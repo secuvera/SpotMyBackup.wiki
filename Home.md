@@ -28,6 +28,10 @@ _Q: Is this code available?_
 
 A: Yep. Right here at Github.
 
+_Q: I got lots of tracks in my playlists and it takes really long to upload. Is this normal?_
+
+A: Yes. Every track is one HTTP-Request to the API. All requests are sent one after another, so we don't overload the API which might lead to errors. 
+
 _Q: Who would need this?_
 
 A: There are several reasons why you want to move your Spotify Data from one account to another. For example we have Premium Accounts via our Mobile Serviceprovider. If you want to move to another provider having the same Spotify Account, it's getting really time consuming. Thanks to SpotMyBackup we just use a new Account.
