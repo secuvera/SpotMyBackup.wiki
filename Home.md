@@ -22,7 +22,7 @@ A: Obviously you need a Spotify-Login using the Spotify OAuth-API. This API need
 
 _Q: I don't trust you guys. What can I do?_
 
-A: Just download the project at Github and copy the files to your webserver. We already implemented the API to work with the URL http://localhost:8888. So if you want to, download XAMPP for example, install and run it on port 8888 locally. Copy all files to your webserver root and point your browser to http://localhost:8888/index.html. You could also register your own Spotify-App and include you own app token in the source. 
+A: Just download the project at Github and copy the files to your webserver. We already implemented the API to work with the URL http://localhost:8888. So if you want to, download XAMPP for example, install and run it on port 8888 locally. Copy all files to your webserver root and point your browser to http://localhost:8888/index.html. You can set it up completely on your own by creating your own app in the spotify developer's program. Be sure to use the appropriate 'client_id' and 'redirect_uri' in both HTML-Files.
 
 _Q: Is this code available?_
 
