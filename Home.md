@@ -22,11 +22,11 @@ A: Obviously you need a Spotify-Login using the Spotify OAuth-API. This API need
 
 _Q: I don't trust you guys. What can I do?_
 
-A: Just download the project at Github and copy the files to your webserver. We already implemented the API to work with the URL http://localhost:8888. So if you want to, download XAMPP for example, install and run it on port 8888 locally. Copy all files to your webserver root and point your browser to http://localhost:8888/index.html. You can set it up completely on your own by creating your own app in the spotify developer's program. Be sure to use the appropriate 'client_id' and 'redirect_uri' in both HTML-Files.
+A: Just download the project at GitHub and copy the files to your webserver. We already implemented the API to work with the URL http://localhost:8888. So if you want to, download XAMPP for example, install and run it on port 8888 locally. Copy all files to your webserver root and point your browser to http://localhost:8888/index.html. You can set it up completely on your own by creating your own app in the spotify developer's program. Be sure to use the appropriate 'client_id' and 'redirect_uri' in both HTML-Files.
 
 _Q: Is this code available?_
 
-A: Yep. Right here at Github.
+A: Yep. Right here at GitHub.
 
 _Q: I got lots of tracks in my playlists and it takes really long to upload. Is this normal?_
 
@@ -38,7 +38,7 @@ A: There are several reasons why you want to move your Spotify Data from one acc
 
 _Q: I'm missing something!_
 
-A: We don't. But maybe just we don't know, there's something missing. So feel free to send us a ticket via Github.
+A: We don't. But maybe just we don't know, there's something missing. So feel free to send us a ticket via GitHub.
 
 _Q: Are you sure this thing is safe?_
 
